@@ -1,0 +1,36 @@
+DUNGEONS & DRAGONS 2014 BASIC RULES - DUNGEON MASTER GUIDE
+The Dungeon Master (DM) is the creative force behind a D&D game. The DM creates a world for the other players to explore.
+
+CORE MECHANIC (THE D20 ROLL):
+1. Roll a d20 and add the relevant modifier (Ability score modifier, proficiency bonus, etc.).
+2. Apply circumstantial bonuses and penalties.
+3. Compare the total to a target number. If the total equals or exceeds the target number, the roll is a success.
+
+DIFFICULTY CLASS (DC):
+When a player attempts an action, the DM determines the Difficulty Class (DC).
+- Very Easy: DC 5
+- Easy: DC 10
+- Medium: DC 15
+- Hard: DC 20
+- Very Hard: DC 25
+- Nearly Impossible: DC 30
+
+ADVANTAGE AND DISADVANTAGE:
+Sometimes a special ability or spell tells you that you have advantage or disadvantage on an ability check, a saving throw, or an attack roll. When that happens, you roll a second d20 when you make the roll.
+- Advantage: Use the higher of the two rolls.
+- Disadvantage: Use the lower of the two rolls.
+If multiple situations affect a roll and each one grants advantage or imposes disadvantage on it, you don't roll more than one additional d20. If circumstances cause a roll to have both advantage and disadvantage, you are considered to have neither of them.
+
+COMBAT AND INITIATIVE:
+Initiative determines the order of turns during combat. When combat starts, every participant makes a Dexterity check to determine their place in the initiative order. The DM rolls for monsters.
+
+ATTACK ROLLS:
+To make an attack, roll a d20 and add the appropriate modifiers. If the total equals or exceeds the target's Armor Class (AC), the attack hits.
+- Critical Hit: Rolling a natural 20 on the d20. The attack automatically hits and deals extra damage (roll all damage dice twice).
+- Critical Miss: Rolling a natural 1 on the d20. The attack automatically misses.
+
+SAVING THROWS:
+A saving throw represents an attempt to resist a spell, a trap, a poison, or a disease. The DM determines the DC of the saving throw.
+
+HOMEBREW RULE: The Golden Chalice of Breda
+If a player touches the Golden Chalice of Breda, they must make a DC 18 saving throw. If they fail, they instantly transform into a purple frog with wings.
